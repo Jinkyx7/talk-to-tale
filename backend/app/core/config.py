@@ -16,6 +16,11 @@ class Settings(BaseSettings):
     log_level: str = "INFO"
     uploads_dir: Path = Field(default=DATA_DIR / "uploads")
     transcripts_dir: Path = Field(default=DATA_DIR / "transcripts")
+    transcription_backend: str = "funasr"
+    funasr_model_name: str = "iic/speech_paraformer-large-vad-punc_asr_nat-zh-cn-16k-common-vocab8404-pytorch"
+    funasr_vad_model: str | None = "fsmn-vad"
+    funasr_punc_model: str | None = "ct-punc"
+    funasr_spk_model: str | None = None
 
     model_config = SettingsConfigDict(
         env_file=".env",

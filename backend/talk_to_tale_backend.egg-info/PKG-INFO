@@ -7,6 +7,8 @@ Requires-Dist: fastapi<1.0.0,>=0.116.0
 Requires-Dist: pydantic-settings<3.0.0,>=2.10.0
 Requires-Dist: python-multipart<1.0.0,>=0.0.20
 Requires-Dist: uvicorn[standard]<1.0.0,>=0.35.0
+Provides-Extra: asr
+Requires-Dist: funasr; extra == "asr"
 Provides-Extra: dev
 Requires-Dist: httpx<1.0.0,>=0.28.0; extra == "dev"
 Requires-Dist: pytest<9.0.0,>=8.4.0; extra == "dev"

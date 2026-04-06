@@ -21,6 +21,7 @@ def isolate_data_dirs(tmp_path: Path) -> Generator[None, None, None]:
 
     settings.uploads_dir = original_uploads_dir
     settings.transcripts_dir = original_transcripts_dir
+    app.dependency_overrides.clear()
 
 
 @pytest.fixture

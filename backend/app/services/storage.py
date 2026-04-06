@@ -21,9 +21,11 @@ class FileStorageService:
         destination.write_bytes(content)
 
         return SavedAudioFile(
+            stored_filename=stored_name,
             original_filename=upload_file.filename or stored_name,
             content_type=upload_file.content_type,
             stored_path=str(destination),
+            size_bytes=len(content),
         )
 
 
